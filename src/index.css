@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@layer base {
+  @media print {
+    @page {
+      margin: 0;
+      size: 58mm auto;
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      width: 58mm;
+    }
+    .no-print {
+      display: none !important;
+    }
+    .print-only {
+      display: block !important;
+    }
+  }
+
+  .print-only {
+    display: none;
+  }
+}
+
+/* Custom styles for the thermal coupon */
+.thermal-coupon {
+  width: 48mm; /* Printable area */
+  margin: 0 auto;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+  line-height: 1.2;
+  text-align: center;
+  padding: 5mm 0;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.thermal-coupon img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+  filter: grayscale(100%) contrast(200%); /* Force B&W for thermal */
+}
+
+.thermal-coupon h1 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.thermal-coupon .divider {
+  border-top: 1px dashed #000;
+  margin: 8px 0;
+}
+
+.thermal-coupon .patient-info {
+  text-align: left;
+  margin: 10px 0;
+}
+
+.thermal-coupon .footer {
+  font-size: 10px;
+  margin-top: 10px;
+  font-style: italic;
+}

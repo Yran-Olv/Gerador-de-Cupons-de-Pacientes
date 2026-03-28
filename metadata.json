@@ -1,0 +1,5 @@
+{
+  "name": "Laboratório Análises Clínicas Bioklin",
+  "description": "Gerador de cupons térmicos para pacientes do Laboratório Bioklin integrados ao Clinicando. Desenvolvido por Multivus Informática (34) 93300-5932.",
+  "requestFramePermissions": []
+}
